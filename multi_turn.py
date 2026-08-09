@@ -140,7 +140,7 @@ print("=" * 50)
 # When history gets too long you have three strategies:
 # 1. Sliding window — keep only the last N messages
 # 2. Summarise — compress old turns into a summary
-# 3. Selective — keep first turn (context) + last N turns (recent)
+# 3. Selective retention — keep first turn (context) + last N turns (recent)
 
 def trim_sliding_window(messages: Messages, max_messages: int) -> Messages:
     """

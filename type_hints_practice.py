@@ -54,7 +54,7 @@ log_message("Setup complete")    # [LOG]: Setup complete
 # Without [str] you'd just write "list" — vague and unhelpful
 # list[str] tells you and VS Code exactly what's inside
 def join_names(names: list[str]) -> str:
-    return ", ".join(names)
+    return " ".join(names) #" " is the seperator
 
 
 # dict[str, int] = dictionary where keys are strings, values are integers

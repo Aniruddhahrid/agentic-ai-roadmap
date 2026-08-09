@@ -8,8 +8,6 @@
 # ============================================================
 
 # Step 1: a normal function
-def greet(name: str) -> str:
-    return f"Hello, {name}"
 
 
 # Step 2: a wrapper function that adds behaviour around greet
@@ -27,8 +25,11 @@ def add_logging(func):
 
 
 # Step 3: manually applying the wrapper — this is what @ does under the hood
-greet_with_logging = add_logging(greet)
-greet_with_logging("Anirudh")
+@add_logging
+def greet(name: str) -> str:
+    return f"Hello, {name}"
+
+greet("Tharun Kumar")
 # [LOG] Calling: greet
 # [LOG] Returned: Hello, Anirudh
 
@@ -105,10 +106,8 @@ def fast_operation(x: int, y: int) -> int:
 
 # Call both and watch the timer output
 result1 = simulate_api_call("latest AI news")
-print(result1)
 
 result2 = fast_operation(10, 20)
-print(result2)
 
 # ============================================================
 # SECTION 3: Retry decorator
