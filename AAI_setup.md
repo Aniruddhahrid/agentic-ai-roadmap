@@ -1,6 +1,5 @@
 # Agentic AI Roadmap — Complete Environment Specification
-
-**Last Updated:** April 12, 2026  
+ 
 **Current Day:** 30/84 (Week 5 complete)  
 **Student:** Anirudh | GitHub: Aniruddhahrid  
 **Location:** Chennai, India
